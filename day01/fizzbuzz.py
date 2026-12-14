@@ -1,7 +1,7 @@
 # if/elif implementation
 
-def fizzbuzz_bazz(n):
 
+def fizzbuzz_bazz(n):
     if n % 105 == 0:
         return "FizzBuzzBazz"
 
@@ -33,12 +33,12 @@ for i in range(1, 101):
 # Compact comprehension implementation
 
 result = [
-    ''.join(word for divisor, word in [
-        (3, "Fizz"),
-        (5, "Buzz"),
-        (7, "Bazz")
-    ] if i % divisor == 0) or str(i)
-
+    "".join(
+        word
+        for divisor, word in [(3, "Fizz"), (5, "Buzz"), (7, "Bazz")]
+        if i % divisor == 0
+    )
+    or str(i)
     for i in range(1, 101)
 ]
 

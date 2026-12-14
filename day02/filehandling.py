@@ -5,7 +5,7 @@ with open("big.txt", "w") as f:
 with open("big.txt", "r") as f:
     count = 0
     for line in f:
-       count += 1
+        count += 1
     print(f"Total lines: {count}")
 
 count_lines = 0
@@ -17,17 +17,18 @@ with open("big.txt", "r") as f:
 print(f"Total {word}s counted: {count_lines}")
 
 
-
 def read_python_lines(filename):
     with open(filename, "r") as f:
         for line in f:
             if word in line:
                 yield line
 
+
 def filter_lines(lines):
     for line in lines:
         if "def" in line:
             yield line
+
 
 python_lines = read_python_lines("big.txt")
 filtered_lines = filter_lines(python_lines)

@@ -1,20 +1,22 @@
 class person:
-    def __init__ (self, name):
+    def __init__(self, name):
         self.name = name
 
     def greet(self):
         return f"Hello, my name is {self.name}."
 
+
 class teacher(person):
-    def __init__ (self, name, subject):
+    def __init__(self, name, subject):
         super().__init__(name)
         self.subject = subject
 
     def greet(self):
         return f"Hello, I am {self.name}, and I teach {self.subject}."
 
+
 class student(person):
-    def __init__ (self, name, rollno):
+    def __init__(self, name, rollno):
         super().__init__(name)
         self.rollno = rollno
         self.marks = []

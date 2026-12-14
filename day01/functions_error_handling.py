@@ -1,4 +1,3 @@
-
 def calculate_stats(numbers: list) -> dict:
     """
     Calculate minimum, maximum, mean, and count
@@ -12,7 +11,7 @@ def calculate_stats(numbers: list) -> dict:
         "min": min(numbers),
         "max": max(numbers),
         "mean": sum(numbers) / len(numbers),
-        "count": len(numbers)
+        "count": len(numbers),
     }
 
 
@@ -21,8 +20,7 @@ print(calculate_stats([10, 20, 30, 40, 50]))
 print(calculate_stats([]))
 
 
-
-def safe_divide(a: int, b: int) ->int:
+def safe_divide(a: int, b: int) -> int:
     """
     Divide a by b safely.
     Return None if division by zero occurs.

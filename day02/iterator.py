@@ -1,4 +1,10 @@
-it = iter([1, 2, 3,])
+it = iter(
+    [
+        1,
+        2,
+        3,
+    ]
+)
 
 while True:
     try:
@@ -6,4 +12,3 @@ while True:
         pass
     except StopIteration:
         break
-

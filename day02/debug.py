@@ -8,13 +8,14 @@ def class_average(students, passing=40):
     average = total / len(students)
     pass_rate = passed / len(students) * 100
     return average, pass_rate
- 
+
+
 data = [
-    {"name": "asha",  "marks": 88},
-    {"name": "ravi",  "marks": 92},
+    {"name": "asha", "marks": 88},
+    {"name": "ravi", "marks": 92},
     {"name": "meera", "marks": 79},
-    {"name": "dev",   "marks": 40},
+    {"name": "dev", "marks": 40},
 ]
 avg, rate = class_average(data)
-print(f"average: {avg}")      # prints 10.0
+print(f"average: {avg}")  # prints 10.0
 print(f"pass rate: {rate}%")  # prints 75.0
